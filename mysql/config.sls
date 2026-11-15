@@ -98,4 +98,3 @@ mysql_config:
     - group: root
     - mode: 644
     {%- endif %}
-
