@@ -52,4 +52,3 @@ mysql-macos-remove-mysql-fully:
       - /Library/Receipts/MySQL*
       - /private/var/db/receipts/*mysql*
       - /Library/LaunchDaemons/com.oracle.oss.mysql.*
-
