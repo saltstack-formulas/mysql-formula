@@ -2,6 +2,31 @@
 Changelog
 =========
 
+`0.56.5 <https://github.com/saltstack-formulas/mysql-formula/compare/v0.56.4...v0.56.5>`_ (2026-12-15)
+----------------------------------------------------------------------------------------------------------
+
+Bug Fixes
+^^^^^^^^^
+
+
+* add saltext-mysql dependency (\ `84abe53 <https://github.com/saltstack-formulas/mysql-formula/commit/84abe5384a72a6eb9c2864b843ec37c7c4dda01f>`_\ )
+* **ci:** fixes for non-debian of families (\ `ec87e0e <https://github.com/saltstack-formulas/mysql-formula/commit/ec87e0e63038148eb15ed21dd4ecd1f92543712c>`_\ )
+* **osfamilymap:** fix package names for debian bookworm and above (\ `afc7eea <https://github.com/saltstack-formulas/mysql-formula/commit/afc7eeacdf5b4e2f1ab1aaa1bf2fd2a91de7ccbe>`_\ )
+* osmap (\ `ae00b4e <https://github.com/saltstack-formulas/mysql-formula/commit/ae00b4eb6a876299deb288785c3705a71ba92cc6>`_\ )
+
+Code Refactoring
+^^^^^^^^^^^^^^^^
+
+
+* get rid of supported_sections.yaml (\ `b91260a <https://github.com/saltstack-formulas/mysql-formula/commit/b91260a07f64db803ce8e20cc8c3d759bb0f748c>`_\ )
+* reduce line length to satisfy salt-lint (\ `126702b <https://github.com/saltstack-formulas/mysql-formula/commit/126702ba6b7dbe7981effd5e2b92896b9e1110b2>`_\ )
+
+Maintenance
+^^^^^^^^^^^
+
+
+* **copier:** apply template https://github.com/dafyddj/copier-ssf-ci at v2.12.2 (\ `483414e <https://github.com/saltstack-formulas/mysql-formula/commit/483414e36164ee5bb858fc75fda29f8a67cbbfa7>`_\ )
+
 `0.56.4 <https://github.com/saltstack-formulas/mysql-formula/compare/v0.56.3...v0.56.4>`_ (2023-11-28)
 ----------------------------------------------------------------------------------------------------------
 
